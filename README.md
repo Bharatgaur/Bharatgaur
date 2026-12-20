@@ -1,155 +1,327 @@
-<div align="left">
-
-# Hi, I'm Bharat Gaur
-
-### Data Analyst &nbsp;|&nbsp; Data Scientist &nbsp;|&nbsp; Machine Learning & AI Engineering
-</div>
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Bharat%20Gaur&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%86%92%20Data%20Scientist%20%7C%20ML%20Engineer&descSize=22&descAlignY=58&animation=fadeIn" alt="Bharat Gaur" />
+
 <a href="https://github.com/Bharatgaur">
-  <img 
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&multiline=false&width=900&height=80&lines=%E2%9A%A1+Turning+Raw+Data+Into+Intelligent+Decisions+%E2%9A%A1;%F0%9F%A4%96+Building+AI+%7C+ML+%7C+MLOps+Systems;%F0%9F%9A%80+Creating+Production+Ready+ML+Pipelines;%F0%9F%8E%93+M.S.+CS+(AI+%26+ML)+%E2%80%94+IIT+Guwahati;%F0%9F%92%BB+Open+For+Data+Science+%7C+AI+Engineer+Roles+(Remote)"
-    alt="Typing SVG"
-  />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00D9FF&center=true&vCenter=true&width=900&height=60&lines=Turning+raw+data+into+decisions+people+can+trust;Building+ML+pipelines+that+are+measured%2C+tested+and+documented;Python+%7C+SQL+%7C+Spark+%7C+TensorFlow+%7C+MLflow+%7C+Docker;M.S.+Computer+Science+(ML+%26+AI+Engineering)+%E2%80%94+IIT+Guwahati;Open+to+Data+Science+%7C+ML+%7C+AI+Engineer+roles+(Remote)" alt="Typing SVG" />
 </a>
 
-<img 
-src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=footer"
-/>
+<br/>
 
-<br>
+<a href="https://www.linkedin.com/in/bharat-gaur/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://enchanting-gymnast-985.notion.site/Bharat-Gaur-b9178419ef3d4a428dc805b3c8fa0876"><img src="https://img.shields.io/badge/Portfolio-View-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.kaggle.com/rajdootbharatgaur"><img src="https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+<a href="mailto:bgaurbharat@gmail.com"><img src="https://img.shields.io/badge/Email-bgaurbharat%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<img src="https://komarev.com/ghpvc/?username=bharatgaur&label=Profile%20Views&color=2e75b6&style=flat" />
+<br/><br/>
 
-<a href="https://www.linkedin.com/in/bharat-gaur/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://www.kaggle.com/rajdootbharatgaur">
-<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white" />
-</a>
-
-<a href="https://medium.com/@bgaurbharat">
-<img src="https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium&logoColor=white" />
-</a>
-
-<a href="https://www.hackerrank.com/profile/bgaurbharat">
-<img src="https://img.shields.io/badge/HackerRank-2EC866?style=flat&logo=hackerrank&logoColor=white" />
-</a>
+<img src="https://img.shields.io/badge/Experience-2.5%2B%20years%20in%20data%20analytics-2e75b6?style=flat-square" alt="Experience" />
+<img src="https://img.shields.io/badge/Projects-6%20audited%20and%20documented-2ea44f?style=flat-square" alt="Projects" />
+<img src="https://img.shields.io/badge/Availability-Remote%20%7C%20Delhi%20NCR-orange?style=flat-square" alt="Availability" />
 
 </div>
 
-<div align="left">
-
+---
 
 ## About Me
 
-I'm a Data Analyst transitioning into Data Science and AI Engineering, with a Mechanical Engineering background and a strong, self-driven habit of building complete, working systems rather than isolated notebooks.
+I am a data analyst moving into **data science and machine learning engineering**. I started in analytics, MIS reporting and dashboarding, and I now build end-to-end ML systems: data preparation, modelling, evaluation, serving and automation.
 
-- 🎓 **M.S. in Computer Science — Machine Learning & AI Engineering**, IIT Guwahati
-- 📊 Background in data analysis, MIS reporting, and dashboarding, now applying that foundation to machine learning and AI systems
-- 📁 Full project **[Portfolio](https://enchanting-gymnast-985.notion.site/Bharat-Gaur-b9178419ef3d4a428dc805b3c8fa0876?pvs=143)**
-- ✅ **Open to Data Analyst / Data Scientist / ML Engineer roles — remote-friendly, including IST night-shift / overlap with US hours**
+What sets my work apart is how I treat results. For every project below I re-ran the code, checked it for **data leakage and train/serve mismatch**, fixed what I found, and published the **measured numbers together with the limitations**. When a metric turned out lower than first reported, the repository says so.
 
-</div>
-
-
-## Featured Projects
-
-| Project | Description | Tech Stack |
-|---|---|---|
-| ✈️ **[Productionization of ML Systems — Voyage Analytics: Integrating MLOps in Travel](https://github.com/Bharatgaur/voyage_analytics_mlops)** | Regression, classification & recommendation models in a production pipeline with experiment tracking, containerized deployment, and CI/CD | `MLflow` `Docker` `Kubernetes` `Jenkins` `Airflow` `Flask` |
-| 💳 **[Distributed Machine Learning — Financial Forecasting Frontier](https://github.com/Bharatgaur/Distributed-Machine-Learning-Financial-Forecasting-Frontier)** | Bank-marketing prediction pipeline trained on Spark ML over a Hadoop/Hive data warehouse, with a real-time Spark Streaming scoring module | `Hadoop` `Hive` `PySpark` `Spark ML` `Spark Streaming` |
-| 🏬 **[Advanced Machine Learning — Retail Store Optimization](https://github.com/Bharatgaur/Integrated-Retail-Analytics-for-Store-Optimization)** | Demand forecasting, customer segmentation, and market-basket analysis for store optimization | `XGBoost` `ARIMA` `K-Means` `mlxtend` |
-| 🛒 **[Deep Learning — DeepCSAT: Customer Satisfaction Prediction](https://github.com/Bharatgaur/DeepCSAT-E-Commerce-Customer-Satisfaction-Score-Prediction)** | Deep ANN combining structured features with TF-IDF + sentiment-derived NLP features to predict e-commerce CSAT scores | `TensorFlow` `NLP` `Flask` |
-| 🧠 **[Computer Vision — DeepFER: Facial Emotion Recognition](https://github.com/Bharatgaur/Facial-Emotion-Recognition-Using-Deep-Learning)** | Custom CNN benchmarked against MobileNetV2 & VGG16 transfer learning, with real-time webcam inference | `TensorFlow/Keras` `OpenCV` `Transfer Learning` |
-| 🤖 **[IndustryGPT: Specialized LLM Bot Using Pre-Trained Models — Deep Learning for NLP](https://github.com/Bharatgaur/llm_bot)** | Fine-tuned TinyLlama-1.1B with QLoRA on a curated education-domain dataset; multi-mode inference (local → API → rule-based fallback) | `Transformers` `PEFT/LoRA` `bitsandbytes` `Streamlit` |
+- 🎓 **M.S. in Computer Science (Machine Learning & AI Engineering)**, IIT Guwahati
+- 📊 2.5+ years of experience in data analysis, MIS and BI reporting
+- 🔎 Strong habit of validating models: baselines, leakage checks, per-class metrics, reproducible logs
+- 🌍 Open to **remote roles** (Data Scientist, ML Engineer, AI Engineer, Data Analyst), including IST night-shift or US-overlap schedules
 
 ---
 
-## Tech Stack
+## What I Bring
 
-**Languages & Core**
+<table>
+<tr>
+<td width="25%" valign="top">
+
+### 📊 Analytics
+SQL, Python, Excel, Power BI, Tableau, Looker Studio. KPI dashboards, automated reporting, EDA, hypothesis and A/B testing
+
+</td>
+<td width="25%" valign="top">
+
+### 🤖 Machine Learning
+Regression, classification, clustering, time-series forecasting, recommenders, class imbalance, model evaluation
+
+</td>
+<td width="25%" valign="top">
+
+### 🧠 Deep Learning and LLMs
+TensorFlow/Keras, CNNs, NLP, transfer learning, Hugging Face, QLoRA fine-tuning
+
+</td>
+<td width="25%" valign="top">
+
+### ⚙️ Data and MLOps
+PySpark and Spark ML, MLflow, Docker, Kubernetes, Airflow, Jenkins, Flask, Streamlit
+
+</td>
+</tr>
+</table>
+
+---
+
+## Featured Projects
+
+Every project was audited: code re-run, results re-measured, issues fixed, limitations written down in the README.
+
+<table>
+<tr>
+<th align="left" width="24%">Project</th>
+<th align="left" width="52%">What I built and what I measured</th>
+<th align="left" width="24%">Stack</th>
+</tr>
+
+<tr>
+<td valign="top">
+
+✈️ **[Voyage Analytics: End-to-End MLOps Pipeline](https://github.com/Bharatgaur/voyage_analytics_mlops)**
+
+</td>
+<td valign="top">
+
+Flight-price regression, gender classification and hotel recommendation behind a Flask API in Docker, with MLflow experiment tracking.<br/>
+Wrote a Jenkins pipeline, Airflow DAGs and Kubernetes manifests (written and reviewed; not run in production).<br/>
+**Found and fixed target leakage** (a price feature derived from the target) and added 18 pytest tests.
+
+</td>
+<td valign="top">
+
+`MLflow` `Docker` `Kubernetes` `Airflow` `Jenkins` `Flask` `pytest`
+
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+
+🏬 **[Retail Store Optimization](https://github.com/Bharatgaur/Integrated-Retail-Analytics-for-Store-Optimization)**
+
+</td>
+<td valign="top">
+
+Weekly demand forecasting on **421K store-department records** (SARIMA, Random Forest, XGBoost). **XGBoost cut RMSE by about 24%** against a last-week baseline.<br/>
+Segmented 45 stores with K-Means and hierarchical clustering and analysed department co-movement for cross-selling.
+
+</td>
+<td valign="top">
+
+`XGBoost` `ARIMA` `K-Means` `mlxtend` `scikit-learn`
+
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+
+🧠 **[DeepFER: Facial Emotion Recognition](https://github.com/Bharatgaur/Facial-Emotion-Recognition-Using-Deep-Learning)**
+
+</td>
+<td valign="top">
+
+Benchmarked a custom CNN against MobileNetV2 and VGG16 on FER-2013 (7 classes). **The custom CNN won: 60% validation accuracy and 0.56 macro F1**, versus 52% and 51% for the transfer-learning models.<br/>
+Fixed an augmentation bug that turned training images white, handled imbalance with class weights, and built a real-time webcam demo with face detection.
+
+</td>
+<td valign="top">
+
+`TensorFlow` `Keras` `OpenCV` `Streamlit` `Flask`
+
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+
+🤖 **[IndustryGPT: Domain-Specialised LLM Bot](https://github.com/Bharatgaur/llm_bot)**
+
+</td>
+<td valign="top">
+
+Fine-tuned **TinyLlama-1.1B with 4-bit QLoRA** on 58 education Q&A pairs (Colab T4) and compared it with the base model: ROUGE-1 **0.38 vs 0.33** on 5 held-out examples.<br/>
+Documented hallucination failures openly; the README states the small-data limits.
+
+</td>
+<td valign="top">
+
+`Transformers` `PEFT / QLoRA` `bitsandbytes` `TRL` `Streamlit`
+
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+
+⚡ **[Bank Marketing on Spark: ML and Streaming](https://github.com/Bharatgaur/Distributed-Machine-Learning-Financial-Forecasting-Frontier)**
+
+</td>
+<td valign="top">
+
+PySpark pipeline on 4,521 bank-marketing records: EDA, feature engineering, logistic regression, decision tree and random forest, evaluated on a held-out test set against a majority-class baseline.<br/>
+**Found that call duration leaked the answer**: removing it moved ROC-AUC from about 0.92 to **0.70**, and the repo reports the honest figure. Also fixed a wrong decision-tree AUC evaluation.<br/>
+Structured Streaming demo (window, watermark) and HDFS/Hive scripts; both are labelled as a demo and as not run on a cluster.
+
+</td>
+<td valign="top">
+
+`PySpark` `Spark ML` `Structured Streaming` `HDFS` `Hive`
+
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+
+🛒 **[DeepCSAT: Customer Satisfaction Prediction](https://github.com/Bharatgaur/DeepCSAT-E-Commerce-Customer-Satisfaction-Score-Prediction)**
+
+</td>
+<td valign="top">
+
+Neural network on 85,907 support tickets: 17 structured features plus 302 text features (TF-IDF and sentiment) for a 5-class CSAT target.<br/>
+**Removed target leakage** (agent averages computed on test data), made preprocessing fit on training data only, and **proved serving matches training on all 319 features**.<br/>
+Honest result: 54% accuracy and 0.27 macro F1 on a heavily imbalanced target (always predicting the top class scores 69%); the README presents it as a pipeline and audit project.
+
+</td>
+<td valign="top">
+
+`TensorFlow` `Keras` `NLP` `TF-IDF` `Flask`
+
+</td>
+</tr>
+</table>
+
+---
+
+## How I Work
+
+| Principle | In practice |
+|---|---|
+| **Measure first** | Baselines, per-class metrics and PR-AUC where the target is imbalanced; no headline number without a baseline |
+| **Hunt for leakage** | Splits happen before any fitting; features that are unknown at prediction time are removed |
+| **Train and serve alike** | The same preprocessing in training and in the API, checked row by row |
+| **Reproducible evidence** | Logs, metrics files and pinned library versions committed next to the code |
+| **Honest documentation** | READMEs list measured results, known limitations and what was not run |
+
+---
+
+## Technical Skills
+
+**Languages and Data**
 
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
 </p>
 
-**Data Analysis & Visualization**
+**BI and Visualisation**
 
 <p>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat" />
-<img src="https://img.shields.io/badge/Seaborn-3776AB?style=flat" />
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white" />
-<img src="https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
+<img src="https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white" alt="Looker Studio" />
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge" alt="Seaborn" />
 </p>
 
-**Machine Learning & Deep Learning**
+**Machine Learning and Deep Learning**
 
 <p>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/XGBoost-006400?style=flat" />
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" />
-<img src="https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white" />
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/XGBoost-006400?style=for-the-badge" alt="XGBoost" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
 </p>
 
-**Big Data & Distributed Computing**
+**Big Data and Distributed Computing**
 
 <p>
-<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat&logo=apachespark&logoColor=white" />
-<img src="https://img.shields.io/badge/Hadoop-66CCFF?style=flat&logo=apachehadoop&logoColor=black" />
-<img src="https://img.shields.io/badge/Apache_Hive-FDEE21?style=flat&logo=apachehive&logoColor=black" />
-<img src="https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white" />
+<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark" />
+<img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" alt="Hadoop" />
+<img src="https://img.shields.io/badge/Apache_Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black" alt="Hive" />
 </p>
 
-**MLOps, Deployment & Cloud**
+**MLOps, APIs and Cloud**
 
 <p>
-<img src="https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white" />
-<img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white" />
-<img src="https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white" />
-<img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" />
-<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow" />
+<img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Airflow" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-**Databases**
+**Cloud:** Google Colab (GPU training), AWS and Google Cloud fundamentals
 
-<p>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white" />
-</p>
+**Statistics and Methods:** hypothesis testing, A/B testing, confidence intervals, Monte Carlo simulation, regularisation, cross-validation, hyper-parameter tuning, class-imbalance handling, anomaly detection, PCA, model explainability
+
+---
+
+## Experience
+
+| Role | Organisation | Period | Highlights |
+|---|---|---|---|
+| **Data Analyst** | Samatrix Consulting Pvt. Ltd., Gurugram | Jul 2025 to present | Analyses business data with Python and SQL; builds validated, analysis-ready datasets; automates recurring reports and dashboards; turns findings into recommendations for business teams |
+| **Data Analyst / MIS Executive** | Moozza Footwear LLP, Bahadurgarh | Jul 2024 to Jun 2025 | Sales and inventory analysis that guided purchasing decisions; automated MIS reports and KPI dashboards for real-time visibility |
+| **QA/QC Engineer** | ARC Infratech | 2022 to 2024 | Quality-inspection data analysis |
+| **Supply Chain Engineer** | Shaurya Plastic Molding Works | 2018 to 2022 | Inventory and demand data analysis |
+
+---
+
+## Education and Certifications
+
+- 🎓 **M.S. in Computer Science, Machine Learning & AI Engineering:** IIT Guwahati
+- 🎓 **B.Tech in Mechanical Engineering:** Aligarh College of Engineering & Technology
+- 📜 **Certified in Full Stack Data Science and Advanced Data Science & AI**
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Bharatgaur&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bharatgaur&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+</div>
 
 ---
 
 <div align="center">
 
-### Let's Connect
+## Let's Connect
 
-I'm actively looking for **Data Analyst, Data Scientist, ML Engineer, or AI Engineer** opportunities — open to remote roles, including night-shift / US-overlap schedules.
+I am looking for **Data Scientist, ML Engineer, AI Engineer or Data Analyst** roles. Remote-friendly, including night-shift and US-overlap schedules.
 
-<a href="https://www.linkedin.com/in/bharat-gaur/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/bharat-gaur/"><img src="https://img.shields.io/badge/LinkedIn-Message_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:bgaurbharat@gmail.com"><img src="https://img.shields.io/badge/Email-Write_to_me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://enchanting-gymnast-985.notion.site/Bharat-Gaur-b9178419ef3d4a428dc805b3c8fa0876"><img src="https://img.shields.io/badge/Portfolio-Open-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.kaggle.com/rajdootbharatgaur"><img src="https://img.shields.io/badge/Kaggle-Follow-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
 
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=bgaurbharat@gmail.com" target="_blank">
-  <img 
-    src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" 
-    alt="Email"
-  />
-</a>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Bharatgaur&label=Profile%20views&color=2e75b6&style=flat-square" alt="Profile views" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="footer" />
 
 </div>
