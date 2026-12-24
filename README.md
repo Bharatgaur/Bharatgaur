@@ -16,7 +16,7 @@
 <br/><br/>
 
 <img src="https://img.shields.io/badge/Experience-2.5%2B%20years%20in%20data%20analytics-2e75b6?style=flat-square" alt="Experience" />
-<img src="https://img.shields.io/badge/Projects-6%20audited%20and%20documented-2ea44f?style=flat-square" alt="Projects" />
+<img src="https://img.shields.io/badge/Projects-8%20documented%20with%20measured%20results-2ea44f?style=flat-square" alt="Projects" />
 <img src="https://img.shields.io/badge/Availability-Remote%20%7C%20Delhi%20NCR-orange?style=flat-square" alt="Availability" />
 
 </div>
@@ -43,7 +43,7 @@ What sets my work apart is how I treat results. For every project below I re-ran
 <td width="25%" valign="top">
 
 ### 📊 Analytics
-SQL, Python, Excel, Power BI, Tableau, Looker Studio. KPI dashboards, automated reporting, EDA, hypothesis and A/B testing
+SQL (star schema, window functions), Python, Excel, Power BI, Tableau, Looker Studio. KPI dashboards, automated reporting, EDA, RFM, hypothesis testing
 
 </td>
 <td width="25%" valign="top">
@@ -61,7 +61,7 @@ TensorFlow/Keras, CNNs, NLP, transfer learning, Hugging Face, QLoRA fine-tuning
 <td width="25%" valign="top">
 
 ### ⚙️ Data and MLOps
-PySpark and Spark ML, MLflow, Docker, Kubernetes, Airflow, Jenkins, Flask, Streamlit
+PySpark and Spark ML, MLflow, FastAPI, Docker, GitHub Actions CI, Cloud Run, Kubernetes, Airflow, Jenkins, Flask
 
 </td>
 </tr>
@@ -71,13 +71,53 @@ PySpark and Spark ML, MLflow, Docker, Kubernetes, Airflow, Jenkins, Flask, Strea
 
 ## Featured Projects
 
-Every project was audited: code re-run, results re-measured, issues fixed, limitations written down in the README.
+Ordered by impact, strongest first. Every project has its code re-run, results measured and limitations written down in the README.
 
 <table>
 <tr>
 <th align="left" width="24%">Project</th>
 <th align="left" width="52%">What I built and what I measured</th>
 <th align="left" width="24%">Stack</th>
+</tr>
+
+<tr>
+<td valign="top">
+
+🎯 **[Term-Deposit Call Targeting Service](https://github.com/Bharatgaur/term-deposit-targeting-service)**
+
+</td>
+<td valign="top">
+
+Ranks bank clients by how likely they are to say yes to a term-deposit call. Uses a **time-based split** (train 2008, validate 2009, test 2010 used once) and drops the post-call duration column, which leaks the answer. **XGBoost: ROC-AUC 0.70 on validation and 0.67 on the 2010 test** (95% range 0.65 to 0.70), six runs compared in MLflow.<br/>
+Served with **FastAPI** (input validation, 7 pytest tests), packaged in **Docker**, checked by **GitHub Actions CI** and auto-deployed to **Google Cloud Run** ([live demo](https://term-deposit-targeting-service-887655881501.asia-south2.run.app/docs)).<br/>
+**Reported the weak spots in the model card:** most of the score comes from the campaign month, and predicted probabilities drift between years (30% predicted vs 52% actual in 2010), so scores are for ranking only.
+
+</td>
+<td valign="top">
+
+`XGBoost` `MLflow` `FastAPI` `Docker` `GitHub Actions` `Cloud Run` `SHAP` `pytest`
+
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+
+🛍️ **[Olist E-commerce: SQL Pipeline, RFM and Analytics](https://github.com/Bharatgaur/retail-sql-rfm-analytics)**
+
+</td>
+<td valign="top">
+
+SQL star-schema pipeline over 9 Olist tables (**96K delivered orders**, 13.2M BRL) with a one-command rebuild and **10 pytest checks** (no lost orders, no duplicate fact rows, revenue reconciles to source). One index cut 200 customer lookups from 7.9 s to 0.017 s.<br/>
+**RFM segmentation** (cross-checked with K-Means) shows 30% of customers give 58% of revenue. Late deliveries (8% of orders) average 2.6 stars against 4.3 on time (Mann-Whitney U, p < 0.001; association only, not proof of cause).<br/>
+ARIMA(1,1,0) backtest: MAPE 6.9% against 8.5% for a naive forecast (suggestive only). Delivered a Power BI dashboard and an Excel pack reconciled to the SQL totals.
+
+</td>
+<td valign="top">
+
+`SQL` `SQLite` `Python` `pytest` `Power BI` `statsmodels` `scikit-learn`
+
+</td>
 </tr>
 
 <tr>
@@ -96,44 +136,6 @@ Wrote a Jenkins pipeline, Airflow DAGs and Kubernetes manifests (written and rev
 <td valign="top">
 
 `MLflow` `Docker` `Kubernetes` `Airflow` `Jenkins` `Flask` `pytest`
-
-</td>
-</tr>
-
-<tr>
-<td valign="top">
-
-🏬 **[Retail Store Optimization](https://github.com/Bharatgaur/Integrated-Retail-Analytics-for-Store-Optimization)**
-
-</td>
-<td valign="top">
-
-Weekly demand forecasting on **421K store-department records** (SARIMA, Random Forest, XGBoost). **XGBoost cut RMSE by about 24%** against a last-week baseline.<br/>
-Segmented 45 stores with K-Means and hierarchical clustering and analysed department co-movement for cross-selling.
-
-</td>
-<td valign="top">
-
-`XGBoost` `ARIMA` `K-Means` `mlxtend` `scikit-learn`
-
-</td>
-</tr>
-
-<tr>
-<td valign="top">
-
-🧠 **[DeepFER: Facial Emotion Recognition](https://github.com/Bharatgaur/Facial-Emotion-Recognition-Using-Deep-Learning)**
-
-</td>
-<td valign="top">
-
-Benchmarked a custom CNN against MobileNetV2 and VGG16 on FER-2013 (7 classes). **The custom CNN won: 60% validation accuracy and 0.56 macro F1**, versus 52% and 51% for the transfer-learning models.<br/>
-Fixed an augmentation bug that turned training images white, handled imbalance with class weights, and built a real-time webcam demo with face detection.
-
-</td>
-<td valign="top">
-
-`TensorFlow` `Keras` `OpenCV` `Streamlit` `Flask`
 
 </td>
 </tr>
@@ -160,6 +162,25 @@ Documented hallucination failures openly; the README states the small-data limit
 <tr>
 <td valign="top">
 
+🏬 **[Retail Store Optimization](https://github.com/Bharatgaur/Integrated-Retail-Analytics-for-Store-Optimization)**
+
+</td>
+<td valign="top">
+
+Weekly demand forecasting on **421K store-department records** (SARIMA, Random Forest, XGBoost). **XGBoost cut RMSE by about 24%** against a last-week baseline.<br/>
+Segmented 45 stores with K-Means and hierarchical clustering and analysed department co-movement for cross-selling.
+
+</td>
+<td valign="top">
+
+`XGBoost` `ARIMA` `K-Means` `mlxtend` `scikit-learn`
+
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+
 ⚡ **[Bank Marketing on Spark: ML and Streaming](https://github.com/Bharatgaur/Distributed-Machine-Learning-Financial-Forecasting-Frontier)**
 
 </td>
@@ -173,6 +194,25 @@ Structured Streaming demo (window, watermark) and HDFS/Hive scripts; both are la
 <td valign="top">
 
 `PySpark` `Spark ML` `Structured Streaming` `HDFS` `Hive`
+
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+
+🧠 **[DeepFER: Facial Emotion Recognition](https://github.com/Bharatgaur/Facial-Emotion-Recognition-Using-Deep-Learning)**
+
+</td>
+<td valign="top">
+
+Benchmarked a custom CNN against MobileNetV2 and VGG16 on FER-2013 (7 classes). **The custom CNN won: 60% validation accuracy and 0.56 macro F1**, versus 52% and 51% for the transfer-learning models.<br/>
+Fixed an augmentation bug that turned training images white, handled imbalance with class weights, and built a real-time webcam demo with face detection.
+
+</td>
+<td valign="top">
+
+`TensorFlow` `Keras` `OpenCV` `Streamlit` `Flask`
 
 </td>
 </tr>
@@ -265,13 +305,16 @@ Honest result: 54% accuracy and 0.27 macro F1 on a heavily imbalanced target (al
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
 <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
 <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
 <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Cloud_Run-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Cloud Run" />
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-**Cloud:** Google Colab (GPU training), AWS and Google Cloud fundamentals
+**Cloud:** Google Cloud Run (live deployment), Google Colab (GPU training), AWS fundamentals
 
 **Statistics and Methods:** hypothesis testing, A/B testing, confidence intervals, Monte Carlo simulation, regularisation, cross-validation, hyper-parameter tuning, class-imbalance handling, anomaly detection, PCA, model explainability
 
