@@ -16,7 +16,7 @@
 <br/><br/>
 
 <img src="https://img.shields.io/badge/Experience-2.5%2B%20years%20in%20data%20analytics-2e75b6?style=flat-square" alt="Experience" />
-<img src="https://img.shields.io/badge/Projects-8%20documented%20with%20measured%20results-2ea44f?style=flat-square" alt="Projects" />
+<img src="https://img.shields.io/badge/Projects-9%20documented%20with%20measured%20results-2ea44f?style=flat-square" alt="Projects" />
 <img src="https://img.shields.io/badge/Availability-Remote%20%7C%20Delhi%20NCR-orange?style=flat-square" alt="Availability" />
 
 </div>
@@ -96,6 +96,26 @@ Served with **FastAPI** (input validation, 7 pytest tests), packaged in **Docker
 <td valign="top">
 
 `XGBoost` `MLflow` `FastAPI` `Docker` `GitHub Actions` `Cloud Run` `SHAP` `pytest`
+
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+
+📨 **[Complaint Triage Assistant: NLP Classifier with Similar-Case Search](https://github.com/Bharatgaur/complaint-triage-assistant)**
+
+</td>
+<td valign="top">
+
+Reads a consumer financial complaint and returns a triage card: product category, confidence, a route-or-review suggestion and the five most similar past complaints. Built on **78K public CFPB complaint narratives** (March to July 2026), split by month so every test month is later than its training data. **TF-IDF + logistic regression: accuracy 0.81 and macro F1 0.74 on the July test** (95% range 0.80 to 0.82; majority-class guess 0.24), used once.<br/>
+**Found and fixed duplicate-text leakage:** 8,381 identical texts had inflated the first scores, so everything was re-measured and the lower numbers are the ones reported. Confidence is informative: **44% of complaints auto-routed at 0.94 accuracy**, the rest go to a person. Sentence embeddings find the right category in the top 5 similar complaints for 92% of June cases.<br/>
+**Weak spots listed in the README:** the suggested issue is right only about 4 in 10 times, some categories are hard (credit reporting, prepaid card), lightly edited copies may remain, and the demo runs locally (Streamlit), not as a hosted service.
+
+</td>
+<td valign="top">
+
+`scikit-learn` `TF-IDF` `sentence-transformers` `Streamlit` `pandas` `Parquet`
 
 </td>
 </tr>
