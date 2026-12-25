@@ -83,7 +83,7 @@ Ordered by impact, strongest first. Every project has its code re-run, results m
 <tr>
 <td valign="top">
 
-🎯 **[Term-Deposit Call Targeting Service](https://github.com/Bharatgaur/term-deposit-targeting-service)**
+🎯 **[term-deposit-targeting-service](https://github.com/Bharatgaur/term-deposit-targeting-service)**
 
 </td>
 <td valign="top">
@@ -103,7 +103,7 @@ Served with **FastAPI** (input validation, 7 pytest tests), packaged in **Docker
 <tr>
 <td valign="top">
 
-📨 **[Complaint Triage Assistant: NLP Classifier with Similar-Case Search](https://github.com/Bharatgaur/complaint-triage-assistant)**
+📨 **[complaint-triage-assistant](https://github.com/Bharatgaur/complaint-triage-assistant)**
 
 </td>
 <td valign="top">
@@ -123,7 +123,7 @@ Reads a consumer financial complaint and returns a triage card: product category
 <tr>
 <td valign="top">
 
-🛍️ **[Olist E-commerce: SQL Pipeline, RFM and Analytics](https://github.com/Bharatgaur/retail-sql-rfm-analytics)**
+🛍️ **[retail-sql-rfm-analytics](https://github.com/Bharatgaur/retail-sql-rfm-analytics)**
 
 </td>
 <td valign="top">
@@ -143,7 +143,7 @@ ARIMA(1,1,0) backtest: MAPE 6.9% against 8.5% for a naive forecast (suggestive o
 <tr>
 <td valign="top">
 
-✈️ **[Voyage Analytics: End-to-End MLOps Pipeline](https://github.com/Bharatgaur/voyage-analytics-mlops)**
+✈️ **[voyage-analytics-mlops](https://github.com/Bharatgaur/voyage-analytics-mlops)**
 
 </td>
 <td valign="top">
@@ -163,7 +163,7 @@ Wrote a Jenkins pipeline, Airflow DAGs and Kubernetes manifests (written and rev
 <tr>
 <td valign="top">
 
-🤖 **[IndustryGPT: Domain-Specialised LLM Bot](https://github.com/Bharatgaur/industrygpt-llm-chatbot)**
+🤖 **[industrygpt-llm-chatbot](https://github.com/Bharatgaur/industrygpt-llm-chatbot)**
 
 </td>
 <td valign="top">
@@ -182,7 +182,7 @@ Documented hallucination failures openly; the README states the small-data limit
 <tr>
 <td valign="top">
 
-🏬 **[Retail Store Optimization](https://github.com/Bharatgaur/retail-store-optimization)**
+🏬 **[retail-store-optimization](https://github.com/Bharatgaur/retail-store-optimization)**
 
 </td>
 <td valign="top">
@@ -201,7 +201,7 @@ Segmented 45 stores with K-Means and hierarchical clustering and analysed depart
 <tr>
 <td valign="top">
 
-⚡ **[Bank Marketing on Spark: ML and Streaming](https://github.com/Bharatgaur/bank-marketing-spark-ml)**
+⚡ **[bank-marketing-spark-ml](https://github.com/Bharatgaur/bank-marketing-spark-ml)**
 
 </td>
 <td valign="top">
@@ -221,7 +221,7 @@ Structured Streaming demo (window, watermark) and HDFS/Hive scripts; both are la
 <tr>
 <td valign="top">
 
-🧠 **[DeepFER: Facial Emotion Recognition](https://github.com/Bharatgaur/deepfer-emotion-recognition)**
+🧠 **[deepfer-emotion-recognition](https://github.com/Bharatgaur/deepfer-emotion-recognition)**
 
 </td>
 <td valign="top">
@@ -240,7 +240,7 @@ Fixed an augmentation bug that turned training images white, handled imbalance w
 <tr>
 <td valign="top">
 
-🛒 **[DeepCSAT: Customer Satisfaction Prediction](https://github.com/Bharatgaur/deepcsat-customer-satisfaction)**
+🛒 **[deepcsat-customer-satisfaction](https://github.com/Bharatgaur/deepcsat-customer-satisfaction)**
 
 </td>
 <td valign="top">
