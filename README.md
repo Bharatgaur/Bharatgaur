@@ -143,7 +143,7 @@ ARIMA(1,1,0) backtest: MAPE 6.9% against 8.5% for a naive forecast (suggestive o
 <tr>
 <td valign="top">
 
-✈️ **[Voyage Analytics: End-to-End MLOps Pipeline](https://github.com/Bharatgaur/voyage_analytics_mlops)**
+✈️ **[Voyage Analytics: End-to-End MLOps Pipeline](https://github.com/Bharatgaur/voyage-analytics-mlops)**
 
 </td>
 <td valign="top">
@@ -163,7 +163,7 @@ Wrote a Jenkins pipeline, Airflow DAGs and Kubernetes manifests (written and rev
 <tr>
 <td valign="top">
 
-🤖 **[IndustryGPT: Domain-Specialised LLM Bot](https://github.com/Bharatgaur/llm_bot)**
+🤖 **[IndustryGPT: Domain-Specialised LLM Bot](https://github.com/Bharatgaur/industrygpt-llm-chatbot)**
 
 </td>
 <td valign="top">
@@ -182,7 +182,7 @@ Documented hallucination failures openly; the README states the small-data limit
 <tr>
 <td valign="top">
 
-🏬 **[Retail Store Optimization](https://github.com/Bharatgaur/Integrated-Retail-Analytics-for-Store-Optimization)**
+🏬 **[Retail Store Optimization](https://github.com/Bharatgaur/retail-store-optimization)**
 
 </td>
 <td valign="top">
@@ -201,7 +201,7 @@ Segmented 45 stores with K-Means and hierarchical clustering and analysed depart
 <tr>
 <td valign="top">
 
-⚡ **[Bank Marketing on Spark: ML and Streaming](https://github.com/Bharatgaur/Distributed-Machine-Learning-Financial-Forecasting-Frontier)**
+⚡ **[Bank Marketing on Spark: ML and Streaming](https://github.com/Bharatgaur/bank-marketing-spark-ml)**
 
 </td>
 <td valign="top">
@@ -221,7 +221,7 @@ Structured Streaming demo (window, watermark) and HDFS/Hive scripts; both are la
 <tr>
 <td valign="top">
 
-🧠 **[DeepFER: Facial Emotion Recognition](https://github.com/Bharatgaur/Facial-Emotion-Recognition-Using-Deep-Learning)**
+🧠 **[DeepFER: Facial Emotion Recognition](https://github.com/Bharatgaur/deepfer-emotion-recognition)**
 
 </td>
 <td valign="top">
@@ -240,7 +240,7 @@ Fixed an augmentation bug that turned training images white, handled imbalance w
 <tr>
 <td valign="top">
 
-🛒 **[DeepCSAT: Customer Satisfaction Prediction](https://github.com/Bharatgaur/DeepCSAT-E-Commerce-Customer-Satisfaction-Score-Prediction)**
+🛒 **[DeepCSAT: Customer Satisfaction Prediction](https://github.com/Bharatgaur/deepcsat-customer-satisfaction)**
 
 </td>
 <td valign="top">
