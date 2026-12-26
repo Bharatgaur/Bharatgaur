@@ -16,7 +16,7 @@
 <br/><br/>
 
 <img src="https://img.shields.io/badge/Experience-2.5%2B%20years%20in%20data%20analytics-2e75b6?style=flat-square" alt="Experience" />
-<img src="https://img.shields.io/badge/Projects-9%20documented%20with%20measured%20results-2ea44f?style=flat-square" alt="Projects" />
+<img src="https://img.shields.io/badge/Projects-10%20documented%20with%20measured%20results-2ea44f?style=flat-square" alt="Projects" />
 <img src="https://img.shields.io/badge/Availability-Remote%20%7C%20Delhi%20NCR-orange?style=flat-square" alt="Availability" />
 
 </div>
@@ -136,6 +136,26 @@ ARIMA(1,1,0) backtest: MAPE 6.9% against 8.5% for a naive forecast (suggestive o
 <td valign="top">
 
 `SQL` `SQLite` `Python` `pytest` `Power BI` `statsmodels` `scikit-learn`
+
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+
+🎬 **[videogen](https://github.com/Bharatgaur/videogen)**
+
+</td>
+<td valign="top">
+
+One English-learning video a day, end to end: **Gemini** writes the script, **Google Text-to-Speech** narrates it, **Whisper** times the captions, **FFmpeg** builds the video and the **YouTube API** schedules it. Runs on **GitHub Actions**, with duplicate-upload protection and 7 offline tests.<br/>
+Renders one caption image per word instead of every frame: a 6.3-minute 720p video in 77 s on 2 cores (test audio).<br/>
+**Limit:** scripts are published without an automatic fact check.
+
+</td>
+<td valign="top">
+
+`Gemini API` `Text-to-Speech` `faster-whisper` `FFmpeg` `YouTube API` `GitHub Actions` `pytest`
 
 </td>
 </tr>
