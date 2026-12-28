@@ -383,8 +383,8 @@ Honest result: 54% accuracy and 0.27 macro F1 on a heavily imbalanced target (al
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Bharatgaur&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bharatgaur&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=Bharatgaur&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Bharatgaur&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 </div>
 
