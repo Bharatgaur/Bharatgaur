@@ -23,7 +23,7 @@
 
 ---
 
-## About Me
+## About Me 
 
 I am a data analyst moving into **data science and machine learning engineering**. I started in analytics, MIS reporting and dashboarding, and I now build end-to-end ML systems: data preparation, modelling, evaluation, serving and automation.
 
