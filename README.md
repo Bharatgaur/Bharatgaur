@@ -42,7 +42,7 @@ What sets my work apart is how I treat results. For every project below I re-ran
 <tr>
 <td width="25%" valign="top">
 
-### 📊 Analytics
+### 📊 Analytics 
 SQL (star schema, window functions), Python, Excel, Power BI, Tableau, Looker Studio. KPI dashboards, automated reporting, EDA, RFM, hypothesis testing
 
 </td>
